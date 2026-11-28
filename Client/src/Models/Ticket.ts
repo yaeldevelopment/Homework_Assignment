@@ -1,8 +1,8 @@
 export enum TicketPriority { low , medium,high};
 export enum TicketStatus {
-   open = "Open",
-  in_progress = "InProgress",
-  closed = "Closed"
+Open,
+InProgress,
+  Closed
 }
 
 export interface Ticket {

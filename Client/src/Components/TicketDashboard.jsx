@@ -5,7 +5,9 @@ import { CreateTicketForm } from './CreateTicketForm';
 import { TicketFilters } from './TicketFilters';
 import { TicketTable } from './TicketTable';
 
-const allStatuses = Object.values(TicketStatus);
+const allStatuses = Object.values(TicketStatus).filter(
+  (status) => typeof status === 'string',
+);
 
 
 export const TicketDashboard = () => {
